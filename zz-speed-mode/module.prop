@@ -1,0 +1,6 @@
+id=zz-speed-mode
+name=Speed Mode Always On
+version=v1.0
+versionCode=1
+author=OpenCode
+description=Set Settings.System speed_mode=1 and Settings.Secure speed_mode_enable=1 at boot and reapply every 1s.

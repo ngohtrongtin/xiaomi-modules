@@ -1,0 +1,8 @@
+*.zip
+*.log
+**/runtime/
+**/backups/
+**/disable
+**/remove
+**/update
+.superpowers/
