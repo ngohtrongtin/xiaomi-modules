@@ -1,6 +1,6 @@
-# zz-speed-mode
+# speed-mode
 
-Magisk `zz-speed-mode`.
+Magisk `speed-mode`.
 
 - `settings put system speed_mode 1`
 - `settings put secure speed_mode_enable 1`
@@ -12,7 +12,7 @@ Magisk `zz-speed-mode`.
 
 Restore/disable:
 ```sh
-sh /data/adb/modules/zz-speed-mode/restore.sh
-# or create /data/adb/modules/zz-speed-mode/disable and reboot
+sh /data/adb/modules/speed-mode/restore.sh
+# or create /data/adb/modules/speed-mode/disable and reboot
 ```
 `restore.sh` kills the loop, `settings put system speed_mode 0`, `settings put secure speed_mode_enable 0`.
