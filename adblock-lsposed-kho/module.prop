@@ -1,6 +1,0 @@
-id=adblock-lsposed-kho
-name=AdBlock LSPosed Kho
-version=v1.0
-versionCode=1
-author=OpenCode
-description=Block Google AdSense/WebView ads in LSPosed Kho module. Does not modify LSPosed itself.

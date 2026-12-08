@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeowPower</string>
+    <string name="module_description">Gỡ bỏ nhiều hạn chế trong Trung tâm bảo mật Xiaomi. Bao gồm bảo vệ sạc (đêm / chung / pogo / sạc nhanh / bypass), hiệu năng &amp; nguồn (tiết kiệm pin / siêu tiết kiệm / giảm xung / nhiệt), hệ thống &amp; nền (AppOps / diệt nền / tự khởi động), cùng giám sát thời gian thực bằng root và các thay đổi hệ thống bền vững.</string>
+
+    <string name="status_disconnected">Chưa kết nối LSPosed</string>
+    <string name="status_disconnected_detail">Hãy kiểm tra: 1) Đã bật mô-đun trong LSPosed; 2) Phạm vi có &quot;Dịch vụ bảo mật&quot;; 3) Đã khởi động lại tiến trình Dịch vụ bảo mật.</string>
+    <string name="status_prefs_failed">Không truy cập được cấu hình</string>
+    <string name="status_prefs_failed_detail">Đã kết nối framework nhưng không truy cập được RemotePreferences. Kiểm tra phiên bản LSPosed có hỗ trợ API hiện đại không.</string>
+    <string name="status_connected">Đã kết nối %1$s</string>
+    <string name="status_detail">Framework %1$s · API %2$d\nPhạm vi %3$s</string>
+
+    <string name="section_monitor">Giám sát thời gian thực (root)</string>
+    <string name="monitor_refresh">Làm mới</string>
+    <string name="monitor_reading">Đang đọc…</string>
+    <string name="monitor_no_root">Không có root, không thể đọc sysfs hoặc thuộc tính hệ thống</string>
+    <string name="monitor_idle">Nhấn &quot;Làm mới&quot; để bắt đầu đọc</string>
+    <string name="monitor_root_ok">Root đã được cấp quyền</string>
+    <string name="monitor_root_fail">Root chưa được cấp quyền</string>
+    <string name="monitor_auto_off">Tự làm mới: Tắt</string>
+    <string name="monitor_auto_on">Tự làm mới: Bật</string>
+    <string name="section_other">Các bảo vệ khác</string>
+    <string name="monitor_updated">Cập nhật lúc %1$s</string>
+
+    <string name="section_persist">Thay đổi bền vững (vẫn còn sau khi tắt mô-đun)</string>
+    <string name="persist_hint">Dùng root để ghi trực tiếp &quot;tắt bảo vệ sạc&quot; vào thuộc tính hệ thống và Settings. Sau khi áp dụng, các kiểm tra bảo vệ thất bại ngay từ nguồn — hạn chế sẽ không quay lại ngay cả khi mô-đun bị tắt hoặc gỡ cài đặt. Giá trị gốc được sao lưu tự động.</string>
+    <string name="persist_apply">Áp dụng</string>
+    <string name="persist_restore">Khôi phục</string>
+    <string name="persist_state_applied">Trạng thái: Đã áp dụng</string>
+    <string name="persist_state_clean">Trạng thái: Chưa áp dụng</string>
+    <string name="persist_working">Đang thực hiện…</string>
+
+    <string name="section_master">Công tắc tổng</string>
+    <string name="master_enabled">Bật mô-đun</string>
+    <string name="master_hint">Khi tắt, mọi can thiệp hook dừng ngay. Ứng dụng đích không cần khởi động lại. Các thay đổi hệ thống bền vững không bị ảnh hưởng.</string>
+
+    <string name="section_night">Bảo vệ sạc qua đêm</string>
+    <string name="night_entry">Chặn điểm vào bảo vệ</string>
+    <string name="night_entry_hint">Chặn NightChargeProtectManager.C() và M() để bảo vệ sạc qua đêm không khởi động. Khuyến nghị.</string>
+    <string name="night_state">Chặn ghi trạng thái (dự phòng)</string>
+    <string name="night_state_hint">Chặn setNightChargingState(1) để ngăn các đường khác bật lại bảo vệ sạc qua đêm.</string>
+
+    <string name="section_protect">Bảo vệ sạc chung (nóng / điều hướng / kéo dài / tay cầm / luôn)</string>
+    <string name="protect_all">Chặn mọi bảo vệ sạc</string>
+    <string name="protect_all_hint">Chặn cổng hg.a.l(true); cả 7 chính sách bảo vệ không khởi động. Chỉ có một cài đặt trong toàn bộ mã.</string>
+    <string name="protect_common">Chặn ghi bảo vệ chung</string>
+    <string name="protect_common_hint">Chặn hoàn toàn e.n() / e.p() gửi các bit bảo vệ smart_chg.</string>
+    <string name="protect_limit">Phần trăm giới hạn</string>
+    <string name="protect_limit_unlimited">Không giới hạn</string>
+    <string name="protect_limit_value">%1$d%%</string>
+    <string name="protect_limit_hint">Khi đặt 100, không gửi giới hạn. Giá trị khác sẽ viết lại ngưỡng bảo vệ thành phần trăm đó.</string>
+
+    <string name="pogo_protect">Bảo vệ sạc đế pogo</string>
+    <string name="pogo_hint">Bảo vệ kích hoạt khi sạc qua đế/pogo và pin trên 79%%, chặn thao tác bật gh.e.</string>
+    <string name="wireless_silence">Tắt sạc không dây im lặng</string>
+    <string name="wireless_hint">Xóa bit im lặng smart_chg 0x80, khôi phục công suất sạc không dây đầy đủ.</string>
+
+    <string name="section_perf">Hiệu năng &amp; Nguồn</string>
+    <string name="perf_power_mode">Chặn chuyển chế độ nguồn</string>
+    <string name="perf_power_mode_hint">Chặn PowerSaverProvider.call chuyển hiệu năng / tiết kiệm pin / siêu tiết kiệm. Các truy vấn vẫn được cho qua.</string>
+    <string name="perf_super_save">Chặn siêu tiết kiệm pin</string>
+    <string name="perf_super_save_hint">Siêu tiết kiệm kích hoạt chuỗi: tắt ứng dụng, diệt nền, đóng băng tự khởi động, tắt hoạt ảnh, hạn chế thông báo &amp; thanh trạng thái. Chặn điểm vào sẽ gỡ hết.</string>
+    <string name="perf_fps">Tắt giảm tần số / giảm độ sáng</string>
+    <string name="perf_fps_hint">Ngăn tiết kiệm pin khóa tần số quét 60Hz, hạ độ sáng và rút ngắn thời gian tắt màn hình.</string>
+    <string name="perf_thermal">Tắt giảm xung vì nhiệt</string>
+    <string name="perf_thermal_hint">Ngăn cấu hình nhiệt được áp dụng, tránh giảm tần số CPU/GPU khi nóng.</string>
+
+    <string name="section_system">Hệ thống &amp; Nền</string>
+    <string name="sys_appops">Gỡ hạn chế AppOps</string>
+    <string name="sys_appops_hint">Cho phép op 10048 (cài đặt), 10049 (khởi động chuỗi), 10050 (định danh thiết bị), 10041 (quay màn hình), 119 (trợ năng), 10054/10055 (đọc/điều khiển màn hình AI).</string>
+    <string name="sys_kill_bg">Tắt diệt tiến trình nền</string>
+    <string name="sys_kill_bg_hint">Ngăn dọn một chạm diệt tiến trình nền và xóa tác vụ gần đây.</string>
+    <string name="sys_autostart">Luôn cho phép tự khởi động</string>
+    <string name="sys_autostart_hint">Hạn chế tự khởi động dùng thư viện quyền của hệ thống, không qua Settings hay AppOps, nên cách thường không hiệu quả.</string>
+
+    <string name="section_fast">Sạc nhanh</string>
+    <string name="fast_off">Không thay đổi</string>
+    <string name="fast_on">Bắt buộc bật</string>
+    <string name="fast_disable">Bắt buộc tắt</string>
+    <string name="fast_hint">Bắt buộc bật cũng bỏ qua kiểm tra khả năng, cho trường hợp thiết bị không kích hoạt sạc nhanh do whitelist hoặc thiếu thuộc tính.</string>
+
+    <string name="section_bypass">Sạc trực tiếp (dùng khi chơi + sạc)</string>
+    <string name="bypass_off">Không thay đổi</string>
+    <string name="bypass_block_on">Chặn tự bật</string>
+    <string name="bypass_block_off">Chặn tự tắt</string>
+    <string name="bypass_hint">Sạc trực tiếp tạm dừng sạc pin và cấp nguồn thẳng cho bo mạch chính.</string>
+
+    <string name="section_health">Sức khỏe pin</string>
+    <string name="health_fake">Giả mạo cấp sức khỏe</string>
+    <string name="health_level">Cấp %1$d</string>
+    <string name="health_hint">Chặn giá trị trả về jh.c.p(). 4 là tốt nhất. Chỉ ảnh hưởng hiển thị và kiểm tra cấp, không đổi dữ liệu SOH gốc.</string>
+
+    <string name="section_debug">Gỡ lỗi</string>
+    <string name="debug_log">Xuất nhật ký gỡ lỗi</string>
+    <string name="debug_hint">TAG nhật ký: MeowPower. Dùng logcat -s MeowPower để xem.</string>
+
+    <string name="footer">Thay đổi cấu hình có hiệu lực ngay — không cần khởi động lại ứng dụng đích.\nSau khi bật mô-đun lần đầu hoặc cập nhật mã mô-đun, hãy khởi động lại tiến trình Dịch vụ bảo mật.\nCác thay đổi bền vững không phụ thuộc mô-đun đang chạy và vẫn có hiệu lực sau khi tắt.\n\nMô-đun này chỉ sửa hành vi trên máy và không tải dữ liệu lên.</string>
+
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_charge">Sạc</string>
+    <string name="tab_system">Hệ thống</string>
+    <string name="tab_settings">Cài đặt</string>
+
+    <string name="app_name_unlicensed">MeowPower (Chưa cấp phép)</string>
+    <string name="restart_scope">Khởi động lại phạm vi</string>
+    <string name="restart_scope_ok">Đã khởi động lại Dịch vụ bảo mật</string>
+    <string name="restart_scope_fail">Khởi động lại thất bại: root không khả dụng</string>
+
+    <string name="status_not_connected">Chưa kết nối</string>
+    <string name="status_config_unavailable">Cấu hình không khả dụng</string>
+    <string name="status_working">Đang hoạt động</string>
+    <string name="status_version">Phiên bản: %1$s (%2$s)</string>
+    <string name="status_version_none">Phiên bản: —</string>
+
+    <string name="info_framework">Framework</string>
+    <string name="info_version">Phiên bản</string>
+    <string name="info_api">API</string>
+    <string name="info_scope">Phạm vi</string>
+    <string name="info_root">Root</string>
+    <string name="info_root_checking">Đang kiểm tra…</string>
+    <string name="info_root_granted">Đã cấp quyền</string>
+    <string name="info_root_denied">Chưa cấp quyền</string>
+    <string name="info_hint">Gợi ý</string>
+    <string name="info_hint_detail">Hãy bật mô-đun trong LSPosed, thêm &quot;Dịch vụ bảo mật&quot; vào phạm vi, rồi khởi động lại tiến trình đó.</string>
+    <string name="info_na">—</string>
+
+    <string name="master_title">Bật mô-đun</string>
+    <string name="master_brief">Khi tắt, mọi can thiệp hook dừng ngay</string>
+    <string name="master_detail">Khi tắt, mô-đun không chặn gì nữa và ứng dụng đích trở về logic gốc. Các thay đổi bền vững đã ghi vào thuộc tính hệ thống và Settings không bị ảnh hưởng và phải khôi phục riêng.</string>
+
+    <string name="night_entry_title">Chặn điểm vào bảo vệ</string>
+    <string name="night_entry_brief">Bảo vệ sạc đêm không khởi động, không còn kẹt 80%%</string>
+    <string name="night_entry_detail">Điểm vào chính của bảo vệ sạc qua đêm. Khi hoạt động, nó khiến firmware giữ sạc ở 80%%. Chặn nó sẽ ngăn toàn bộ chuỗi khởi động, kể cả báo thức nạp lại sạc.</string>
+    <string name="night_state_title">Chặn ghi trạng thái (dự phòng)</string>
+    <string name="night_state_brief">Ngăn các đường khác bật lại bảo vệ</string>
+    <string name="night_state_detail">Bảo vệ sạc qua đêm cuối cùng dựa vào setNightChargingState(1). Ngay cả khi được khởi động bằng đường khác, việc chặn này ngăn hạn chế thực sự được gửi.</string>
+
+    <string name="section_general_protect">Bảo vệ sạc chung</string>
+    <string name="protect_all_title">Chặn mọi bảo vệ sạc</string>
+    <string name="protect_all_brief">Cả 7 chính sách bảo vệ không khởi động</string>
+    <string name="protect_all_detail">Cổng chung cho 7 bảo vệ sạc: đêm, điều hướng, nóng, kéo dài, tay cầm, luôn bật. Chỉ có một cài đặt; chặn một chỗ sẽ tắt hết.</string>
+    <string name="protect_common_title">Chặn ghi bảo vệ chung</string>
+    <string name="protect_common_brief">Không gửi bit bảo vệ smart_chg</string>
+    <string name="protect_common_detail">Bảo vệ chung (nóng / điều hướng / kéo dài) gửi bit smart_chg: 16 bit cao là phần trăm giới hạn (mặc định 80%%), 16 bit thấp là loại bảo vệ. Chặn sẽ dừng mọi lệnh bảo vệ.</string>
+    <string name="limit_title">Phần trăm giới hạn</string>
+    <string name="limit_no_limit">Không giới hạn</string>
+    <string name="limit_detail">Viết lại ngưỡng giới hạn bảo vệ. 100 nghĩa là không gửi giới hạn; 50–99 viết ngưỡng thành phần trăm đó.</string>
+    <string name="override_limit_title">Ghi đè phần trăm giới hạn</string>
+    <string name="override_limit_brief">Khi tắt, khôi phục logic ngưỡng gốc</string>
+    <string name="override_limit_detail">Khi tắt, phần trăm giới hạn bảo vệ chung không bị viết lại và ngưỡng gốc (mặc định 80%%) được dùng. Khi bật, viết lại theo giá trị thanh trượt; 100 sẽ bỏ qua lời gọi bảo vệ.</string>
+
+    <string name="pogo_title">Bảo vệ sạc đế pogo</string>
+    <string name="pogo_brief">Kích hoạt khi sạc qua đế vượt 79%%</string>
+    <string name="pogo_detail">Kích hoạt khi sạc qua đế pogo / chân tiếp xúc và pin vượt 79%%. Dùng để tránh để pin đầy trong thời gian dài khi cắm đế.</string>
+    <string name="wireless_title">Tắt sạc không dây im lặng</string>
+    <string name="wireless_brief">Khôi phục công suất sạc không dây đầy đủ</string>
+    <string name="wireless_detail">Sạc không dây im lặng làm giảm công suất sạc không dây (bit smart_chg 0x80). Bật mục này bỏ hạn chế và sạc đầy công suất.</string>
+
+    <string name="fast_charge_title">Công tắc sạc nhanh</string>
+    <string name="fast_charge_detail">Ghi đè cưỡng bức công tắc sạc nhanh và kiểm tra khả năng. &quot;Bắt buộc bật&quot; cũng bỏ qua kiểm tra whitelist và thuộc tính, cho thiết bị hỗ trợ sạc nhanh nhưng không kích hoạt.</string>
+
+    <string name="bypass_title">Sạc trực tiếp</string>
+    <string name="bypass_detail">Sạc trực tiếp tạm dừng sạc pin và cấp nguồn thẳng cho bo mạch chính. &quot;Chặn tự bật&quot; ngăn sạc dừng khi đang dùng; &quot;Chặn tự tắt&quot; ngăn chế độ bị tắt giữa chừng.</string>
+
+    <string name="health_fake_title">Giả mạo cấp sức khỏe</string>
+    <string name="health_fake_brief">Ghi đè giá trị cấp sức khỏe trả về</string>
+    <string name="health_fake_detail">Chặn giá trị trả về sức khỏe pin (1–4, 4 là tốt nhất). Chỉ ảnh hưởng hiển thị và kiểm tra, không đổi dữ liệu SOH gốc.</string>
+    <string name="health_level_title">Cấp sức khỏe</string>
+    <string name="health_level_value">Cấp %1$d</string>
+    <string name="health_custom_title">Tùy chỉnh hiển thị sức khỏe</string>
+    <string name="health_custom_brief">Chỉ đổi phần trăm hiển thị trên trang bảo vệ sạc. Để trống để không sửa. Nhấn OK để lưu và khởi động lại Dịch vụ bảo mật.</string>
+    <string name="health_custom_placeholder">ví dụ: 88%%</string>
+    <string name="btn_confirm">OK</string>
+
+    <string name="page_charge">Bảo vệ sạc</string>
+    <string name="page_system">Hệ thống &amp; Hiệu năng</string>
+    <string name="page_settings">Cài đặt</string>
+
+    <string name="perf_power_mode_title">Chặn chuyển chế độ nguồn</string>
+    <string name="perf_power_mode_brief">Hiệu năng / tiết kiệm / siêu tiết kiệm không chuyển được</string>
+    <string name="perf_power_mode_detail">Cổng chính cho chuyển chế độ hiệu năng, tiết kiệm pin, siêu tiết kiệm. Khi chặn, cả ba chế độ không bật được; truy vấn trạng thái vẫn cho qua để hiển thị.</string>
+    <string name="perf_super_save_title">Chặn siêu tiết kiệm pin</string>
+    <string name="perf_super_save_brief">Gỡ chuỗi hạn chế của siêu tiết kiệm</string>
+    <string name="perf_super_save_detail">Siêu tiết kiệm kích hoạt chuỗi: tắt ứng dụng, diệt khi khóa màn hình, đóng băng tự khởi động &amp; đường đánh thức, tắt hoạt ảnh, hạn chế thông báo &amp; thanh trạng thái, hạ cấp cảm ứng. Chặn điểm vào sẽ tắt tất cả.</string>
+    <string name="perf_fps_title">Tắt giảm tần số / giảm độ sáng</string>
+    <string name="perf_fps_brief">Tần số quét không bị khóa 60Hz</string>
+    <string name="perf_fps_detail">Ở chế độ tiết kiệm pin, hệ thống: khóa tần số quét 60Hz (nguyên nhân chính gây giật khi tiết kiệm), hạ độ sáng, rút ngắn thời gian tắt màn hình. Bật mục này sẽ ngăn cả ba.</string>
+    <string name="perf_thermal_title">Tắt giảm xung vì nhiệt</string>
+    <string name="perf_thermal_brief">Không buộc hạ xung khi nóng</string>
+    <string name="perf_thermal_detail">Khi nhiệt độ tăng, hệ thống ghi hồ sơ nhiệt vào persist.sys.thermal.config và node kernel /sys/class/thermal/thermal_message/sconfig để giới hạn tần số CPU/GPU. Bật mục này sẽ ngăn việc ghi.</string>
+
+    <string name="sys_appops_title">Gỡ hạn chế AppOps</string>
+    <string name="sys_appops_brief">Cho phép cả 7 hạn chế riêng của MIUI</string>
+    <string name="sys_appops_detail">7 hạn chế riêng của MIUI: 10048 chặn cài đặt ứng dụng, 10049 chặn khởi động chuỗi, 10050 hạn chế đọc định danh thiết bị, 10041 bảo vệ quay màn hình, 119 hạn chế trợ năng, 10054/10055 hạn chế đọc &amp; điều khiển màn hình AI.</string>
+    <string name="sys_kill_bg_title">Tắt diệt tiến trình nền</string>
+    <string name="sys_kill_bg_brief">Dọn một chạm không diệt tiến trình</string>
+    <string name="sys_kill_bg_detail">Dọn một chạm gọi killBackgroundProcesses để diệt tiến trình nền, diệt hàng loạt ID tiến trình, và xóa ứng dụng khỏi danh sách tác vụ gần đây. Bật mục này sẽ chặn tất cả.</string>
+    <string name="sys_autostart_title">Luôn cho phép tự khởi động</string>
+    <string name="sys_autostart_brief">Cho phép tự khởi động khi boot và tự mở</string>
+    <string name="sys_autostart_detail">Hạn chế tự khởi động được đặt qua PERM_ID_AUTOSTART trong thư viện quyền hệ thống (deny = 1, allow = 3), không qua Settings hay AppOps, nên cách thường không hiệu quả. Hệ thống cũng diệt tiến trình của ứng dụng khi tự khởi động bị từ chối.</string>
+
+    <string name="section_network">Hạn chế mạng</string>
+    <string name="net_restrict_title">Gỡ hạn chế mạng</string>
+    <string name="net_restrict_brief">Cho phép mọi truy cập WiFi / dữ liệu di động</string>
+    <string name="net_restrict_detail">Kiểm soát truy cập mạng theo từng ứng dụng: WiFi và dữ liệu di động tách riêng, dữ liệu di động chia theo khe SIM. Quy tắc từ cài đặt thủ công và preset hệ thống. Bật mục này cho phép mọi ứng dụng truy cập mạng.</string>
+    <string name="net_bg_title">Gỡ hạn chế mạng nền</string>
+    <string name="net_bg_brief">Ứng dụng nền có thể truy cập mạng bình thường</string>
+    <string name="net_bg_detail">Hệ thống hạn chế mạng nền theo UID để tiết kiệm pin, cộng một công tắc toàn cục. Bật mục này cho phép truy cập mạng nền.</string>
+    <string name="net_traffic_title">Gỡ ngắt khi hết hạn mức</string>
+    <string name="net_traffic_brief">Mạng không tự ngắt khi hết dữ liệu</string>
+    <string name="net_traffic_detail">Khi hết hạn mức dữ liệu di động, hệ thống tắt công tắc dữ liệu, gây mất mạng đột ngột. Bật mục này ngăn tự ngắt — hãy tự theo dõi mức dùng.</string>
+    <string name="net_tether_title">Gỡ giới hạn dữ liệu hotspot</string>
+    <string name="net_tether_brief">Hotspot không dừng khi đạt giới hạn</string>
+    <string name="net_tether_detail">Khi dữ liệu hotspot đạt giới hạn, hệ thống tắt hotspot và hiện thông báo. Bật mục này ngăn gián đoạn.</string>
+
+    <string name="section_install">Cài đặt ứng dụng</string>
+    <string name="install_verify_title">Gỡ kiểm tra chữ ký khi cài đặt</string>
+    <string name="install_verify_brief">Trình cài đặt bên thứ ba không bị chặn</string>
+    <string name="install_verify_detail">Khi cài đặt, digest chữ ký APK được so với whitelist (chữ ký chính thức Xiaomi hoặc chữ ký đã ghi). Không khớp sẽ hủy cài đặt. Trình cài đặt bên thứ ba và ứng dụng tự ký thường bị chặn.</string>
+
+    <string name="persist_desc">Dùng root để ghi &quot;tắt bảo vệ&quot; vào thuộc tính hệ thống và Settings. Sau khi tắt hoặc gỡ mô-đun, hạn chế không quay lại. Giá trị gốc được sao lưu tự động.</string>
+
+    <string name="debug_title">Xuất nhật ký gỡ lỗi</string>
+    <string name="debug_brief">Ghi mỗi lần chặn vào logcat</string>
+    <string name="debug_detail">Khi bật, mọi lần chặn được ghi nhật ký. Dùng logcat -s MeowPower để xem. Bật khi khắc phục sự cố, nếu không hãy tắt.</string>
+
+    <string name="section_about">Giới thiệu</string>
+    <string name="about_author">Tác giả</string>
+    <string name="about_repo">Kho mã</string>
+    <string name="about_version">Phiên bản</string>
+
+    <string name="footer_text">Thay đổi cấu hình có hiệu lực ngay — không cần khởi động lại ứng dụng đích.\nSau khi bật mô-đun lần đầu hoặc cập nhật mã mô-đun, hãy khởi động lại tiến trình Dịch vụ bảo mật.\nCác thay đổi bền vững không phụ thuộc mô-đun đang chạy và vẫn có hiệu lực sau khi tắt.\n\nMô-đun này chỉ sửa hành vi trên máy và không tải dữ liệu lên.</string>
+
+    <string name="monitor_auto_refresh">Cập nhật lúc %1$s · tự làm mới mỗi 2 giây</string>
+    <string name="monitor_loading">Đang tải…</string>
+
+    <string name="pay_title">Hỗ trợ thanh toán</string>
+    <string name="pay_price">¥8</string>
+    <string name="pay_price_desc">Mô-đun này có giá ¥8</string>
+    <string name="pay_desc">Thanh toán ¥8 bằng mã QR để mở khóa — không giới hạn tính năng.</string>
+    <string name="pay_trial_note">Nếu chưa thanh toán, xác nhận chưa trả hai lần để mở dùng thử miễn phí (chế độ chưa cấp phép, hết hạn mỗi ngày).</string>
+    <string name="pay_qr_title">Mã QR thanh toán</string>
+    <string name="pay_qr_1">Mã QR 1</string>
+    <string name="pay_qr_2">Mã QR 2</string>
+    <string name="pay_enter">Tôi đã trả ¥8, vào</string>
+    <string name="pay_trial_enter">Dùng thử miễn phí, vào</string>
+    <string name="pay_confirm_title">Xác nhận thanh toán</string>
+    <string name="pay_confirm_again">Xác nhận lần nữa</string>
+    <string name="pay_confirm_question">Bạn đã hoàn tất thanh toán chưa?</string>
+    <string name="pay_unpaid">Chưa trả</string>
+    <string name="pay_paid">Tôi đã trả</string>
+
+    <string name="section_language">Ngôn ngữ</string>
+    <string name="language_title">Ngôn ngữ giao diện</string>
+    <string name="language_follow_system">Theo hệ thống</string>
+    <string name="language_zh">中文</string>
+    <string name="language_en">English</string>
+    <string name="language_vi">Tiếng Việt</string>
+
+    <string name="detail_collapse">Thu gọn ▴</string>
+    <string name="detail_expand">Chi tiết ▾</string>
+    <string name="monitor_summary">%1$d%%  %2$s  %3$s  %4$s</string>
+    <string name="monitor_voltage">Điện áp %1$s · Nhiệt độ %2$s · Sức khỏe %3$s</string>
+    <string name="monitor_charge_counter"> · Bộ đếm pin %1$d mAh</string>
+    <string name="monitor_fast_bypass">Sạc nhanh %1$s · Sạc trực tiếp %2$s</string>
+    <string name="monitor_night_smartchg">Bit hỗ trợ sạc đêm %1$s · smartchg %2$s</string>
+    <string name="monitor_heat_ai">Bảo vệ quá nhiệt %1$s · Dự đoán AI %2$s</string>
+    <string name="monitor_root_unavailable">Root không khả dụng hoặc chưa được cấp quyền</string>
+
+    <string name="persist_item_night">Bit hỗ trợ bảo vệ sạc qua đêm</string>
+    <string name="persist_item_ai">Dự đoán sạc AI</string>
+    <string name="persist_item_heat">Bảo vệ sạc quá nhiệt</string>
+    <string name="persist_item_heat_stop">Dừng sạc khi quá nhiệt</string>
+    <string name="persist_item_fast">Công tắc sạc nhanh</string>
+    <string name="persist_item_bypass">Trạng thái sạc trực tiếp</string>
+    <string name="persist_item_battery_health">Cấp sức khỏe pin</string>
+    <string name="persist_log_root_unavailable_apply">root không khả dụng, không thể áp dụng</string>
+    <string name="persist_log_root_unavailable_restore">root không khả dụng, không thể khôi phục</string>
+    <string name="persist_log_recorded">Đã lưu %1$d giá trị gốc, có thể khôi phục bất cứ lúc nào</string>
+    <string name="persist_log_stderr">stderr: %1$s</string>
+    <string name="persist_log_success">Thành công</string>
+    <string name="persist_log_failed">Thất bại</string>
+    <string name="persist_log_complete">Hoàn tất: %1$d/%2$d mục có hiệu lực</string>
+    <string name="persist_log_partial">Các thuộc tính không ghi được thường bị SELinux chặn. Cài Magisk và bật resetprop rồi thử lại.</string>
+    <string name="persist_log_no_backup">Không có bản ghi để khôi phục</string>
+    <string name="persist_log_restored">Đã khôi phục</string>
+</resources>
